@@ -4,41 +4,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta name="description" content="Você é Cruzeirense?" />
-    <link rel="shortcut icon" href="logo.png">
-    <link rel="stylesheet" href="reset.css">
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="E aí, como você tá? Deixe ligado tudo o que combina com o seu momento." />
+    <meta name="theme-color" content="#0b1f6b">
+    <link rel="shortcut icon" href="assets/logo.png">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
-    <script src="jquery.min.js"></script>
-    <title>Você é Cruzeirense?</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Baloo+2:wght@600;700;800&display=swap" rel="stylesheet">
+    <title>E aí, como você tá?</title>
 </head>
 
 <body>
-    <header>
-        <h1 class="titulo">O que você é</h1>
+    <div class="bg-stars" aria-hidden="true"></div>
+
+    <header class="header">
+        <img class="escudo" src="assets/logo.png" alt="Escudo do Cruzeiro" />
+        <h1 class="titulo">E aí, como você tá?</h1>
+        <p class="subtitulo">Deixe ligado tudo o que combina com o seu momento. 💙</p>
     </header>
+
     <main>
         <div class="principal">
             <div class="switch__container">
+                <input id="switch-shadow__cruzeirense" class="switch switch--shadow" type="checkbox" />
+                <label class="switch__label" for="switch-shadow__cruzeirense"></label>
+                <span>Sou cruzeirense</span>
+            </div>
+            <div class="switch__container">
+                <input id="switch-shadow__jogo" class="switch switch--shadow" type="checkbox" />
+                <label class="switch__label" for="switch-shadow__jogo"></label>
+                <span>Assistindo jogo do Cruzeiro</span>
+            </div>
+            <div class="switch__container">
                 <input id="switch-shadow__feliz" class="switch switch--shadow" type="checkbox" />
-                <label for="switch-shadow__feliz"></label>
+                <label class="switch__label" for="switch-shadow__feliz"></label>
                 <span>Feliz</span>
-            </div>
-            <div class="switch__container">
-                <input id="switch-shadow__calmo" class="switch switch--shadow" type="checkbox" />
-                <label for="switch-shadow__calmo"></label>
-                <span>Calmo</span>
-            </div>
-            <div class="switch__container">
-                <input id="switch-shadow__cruzeiro" class="switch switch--shadow" type="checkbox" />
-                <label for="switch-shadow__cruzeiro"></label>
-                <span>Cruzeirense</span>
             </div>
         </div>
     </main>
-    <script src="script.js"></script>
+
+    <script type="module" src="js/script.js"></script>
 </body>
 
 </html>
